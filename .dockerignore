@@ -1,0 +1,8 @@
+node_modules
+.next
+data
+vayu.db
+.git
+.env*
+Dockerfile
+docker-compose.yml
